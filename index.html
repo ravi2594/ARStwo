@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARS INFRATECH</title>
+  <style>
+    :root{--brand:#22c55e;--brand-2:#16a34a}
+    body{font-family:Inter,Arial,sans-serif;margin:0;line-height:1.5;color:#111827}
+    header{background:#fff;box-shadow:0 2px 8px rgba(0,0,0,0.08);position:sticky;top:0;z-index:50}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem}
+    .nav-links a{margin:0 1rem;text-decoration:none;color:#064e3b;font-weight:600}
+    .nav-links a:hover{color:#22c55e}
+    section{padding:4rem 2rem;text-align:center}
+    h2{color:#166534}
+
+    /* Brand lockup */
+    .brand-lockup{display:flex;align-items:center;gap:.75rem;margin-top:.8rem;justify-content:center}
+    .logo-mark{width:56px;height:56px}
+    .logo-type{font-weight:900;letter-spacing:.4px;font-size:clamp(1.6rem,4vw,2.2rem)}
+    .logo-type span{background:linear-gradient(135deg,var(--brand),var(--brand-2));-webkit-background-clip:text;color:transparent}
+    .tagline{margin:.6rem auto 0;max-width:700px;font-weight:600;color:#064e3b;background:#ecfdf5;border:1px solid #bbf7d0;padding:.65rem .8rem;border-radius:12px;line-height:1.35;font-size:clamp(.92rem,1.6vw,1.05rem)}
+
+    /* Logo grid */
+    .logo-grid{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.8rem;grid-template-columns:repeat(6,minmax(120px,1fr));align-items:center}
+    @media (max-width:1024px){.logo-grid{grid-template-columns:repeat(4,minmax(100px,1fr))}}
+    @media (max-width:640px){.logo-grid{grid-template-columns:repeat(2,minmax(120px,1fr))}}
+    .logo{display:grid;place-items:center;aspect-ratio:16/9;background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:.8rem;transition:transform .15s ease}
+    .logo:hover{transform:translateY(-2px)}
+    .logo img{max-width:100%;max-height:100%;object-fit:contain;filter:grayscale(100%);opacity:.9}
+    .logo:hover img{filter:none;opacity:1}
+
+    /* Team Section */
+    #meetourteam{background:#f0fdf4;padding:4rem 0;text-align:center}
+    #meetourteam h2{font-size:2rem;margin-bottom:.8rem;color:#166534}
+    .team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;margin-top:2rem}
+    .team-card{background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(2,6,23,.06);padding:1.2rem}
+    .team-card img{width:120px;height:120px;border-radius:50%;object-fit:cover;margin-bottom:.8rem;border:3px solid #22c55e}
+    .team-card h3{margin:0;color:#14532d;font-weight:700}
+    @media(max-width:640px){#meetourteam{padding:3rem 1rem}.team-card img{width:100px;height:100px}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo-type">ARS <span>INFRATECH</span></div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#clients">Approved Vendors</a>
+        <a href="#meetourteam">Meet Our Team</a>
+      </div>
+    </nav>
+  </header>
+
+  <section id="home">
+    <span class="badge">ISO 9001:2015 Certified</span>
+    <div class="brand-lockup">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" role="img">
+        <defs>
+          <linearGradient id="arsG" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#22c55e"/>
+            <stop offset="100%" stop-color="#166534"/>
+          </linearGradient>
+        </defs>
+        <path d="M8 46h10V24H8zM27 46h10V18H27zM46 46h10V30H46z" fill="url(#arsG)"/>
+        <path d="M6 46h52" stroke="#22c55e" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <div class="logo-type">ARS <span>INFRATECH</span></div>
+    </div>
+    <p class="tagline">A Complete Solution of Electrical, ( AC, DC, Solar Power ), Instrumentation,<br> Civil &amp; Mechanical Work<br><em>(Project, Operation &amp; Maintenance)</em></p>
+  </section>
+
+  <section id="clients">
+    <h2>We Are Approved Vendor Of</h2>
+    <ul class="logo-grid">
+      <li><a class="logo" href="https://www.bhel.com" target="_blank"><img src="https://logo.clearbit.com/bhel.com" alt="BHEL"></a></li>
+      <li><a class="logo" href="https://www.ntpc.co.in" target="_blank"><img src="https://logo.clearbit.com/ntpc.co.in" alt="NTPC"></a></li>
+      <li><a class="logo" href="https://www.iffco.in" target="_blank"><img src="https://logo.clearbit.com/iffco.in" alt="IFFCO"></a></li>
+      <li><a class="logo" href="https://www.iocl.com" target="_blank"><img src="https://logo.clearbit.com/iocl.com" alt="IndianOil"></a></li>
+    </ul>
+  </section>
+
+  <section id="meetourteam">
+    <div class="container">
+      <h2>Meet Our Team</h2>
+      <p class="sub">Our leadership drives excellence through dedication and innovation.</p>
+      <div class="team-grid">
+        <div class="team-card">
+          <img src="https://placehold.co/200x200?text=Shivshankar+Soni" alt="">
+          <h3></h3>
+        </div>
+        <div class="team-card">
+          <img src="https://placehold.co/200x200?text=Mohini+Soni" alt="">
+          <h3></h3>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
